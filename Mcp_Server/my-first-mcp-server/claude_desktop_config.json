@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "my-python-server": {
+      "command": "C:\\path\\to\\your\\project\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\path\\to\\your\\project\\main.py"
+      ]
+    }
+  },
+  "preferences": {
+    "coworkWebSearchEnabled": true,
+    "coworkScheduledTasksEnabled": false,
+    "ccdScheduledTasksEnabled": false,
+    "sidebarMode": "chat"
+  }
+}
